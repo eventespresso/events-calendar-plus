@@ -3,9 +3,9 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.16
+Stable tag: 1.0.17
 Requires at least: 6.0
-Tested up to: 7.1.5
+Tested up to: 7.2
 Requires PHP: 7.4
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -186,17 +186,21 @@ Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
 
+= **v1.0.17** =
+**Fixed**
+* Fix missing scripts and styles for the List View and Grid View add-ons
+
 = **v1.0.16** =
 **Added**
 * Show event price ranges and currency data
 * Add support for the Calendar+ List View and Grid View add-ons
 
-= [1.0.15] 2026-09-15 =
+= **v1.0.15** 2026-09-15 =
 
 **Fixed**
 * Fix calendar assets not loading when another plugin registers scripts before Calendar Plus
 
-= [1.0.14] 2026-09-11 =
+= **v1.0.14** 2026-09-11 =
 
 **Added**
 * Load polyfills on WordPress versions below 6.8
@@ -211,15 +215,15 @@ Remember to always make a backup of your database and files before updating!
 * Debounce applying filters while the user is typing
 * Add category text color support
 
-= [1.0.13] 2026-01-20 =
+= **v1.0.13** 2026-01-20 =
 
 * Maintenance release
 
-= [1.0.12] 2026-01-16 =
+= **v1.0.12** 2026-01-16 =
 **Fixed**
 * [Removed Eventespresso i18n Dependencies (#2075)]
 
-= [1.0.11] 2026-01-14 =
+= **v1.0.11** 2026-01-14 =
 **Added**
 * [Add support for Events Calendar Plus Anywhere (#2070)]
 
@@ -227,12 +231,12 @@ Remember to always make a backup of your database and files before updating!
 * [Fix events not showing on end of month (#2068)]
 * [Added inputs For editing filter labels applied to Calendar+ filters (Barista#1469) (#2071)]
 
-= [1.0.10] 2025-10-07 =
+= **v1.0.10** 2025-10-07 =
 
 **Changed**
 * [Missing file fix]
 
-= [1.0.9] 2025-10-07 =
+= **v1.0.9** 2025-10-07 =
 
 **Changed**
 * [Fixed Z Index Issue Of Popover For Horizontal Filters (Barista#1439) (#1969)]
@@ -240,12 +244,12 @@ Remember to always make a backup of your database and files before updating!
 * [Filter Customization and Shortcodes (Barista#1381) (#1981)]
 * [Remove Duplicate Events (Barista#1451) (#1996)]
 
-= [1.0.8] 2025-08-22 =
+= **v1.0.8** 2025-08-22 =
 
 **Fixed**
 * [Fixed Incorrect Import of i18n Utility from EE Core (Barista#1438) (#1953)]
 
-= [1.0.7] 2025-08-21 =
+= **v1.0.7** 2025-08-21 =
 
 **Changed**
 * [Fixed Empty Placeholder Showing On Detail Modals When No Tags Or Categories Are There (Barista#1431) (#1949)]
@@ -253,18 +257,18 @@ Remember to always make a backup of your database and files before updating!
 * [Fixed Get Direction From Complete Address Details (Barista#1436) (#1950)]
 * [Add Setting for Category Text Color (Barista#1432) (#1951)]
 
-= [1.0.6] 2025-07-25 =
+= **v1.0.6** 2025-07-25 =
 
 **Fixed**
 * [Fix Events CalendarPlus API URL on Multi-Site (#1934)]
 * [Fix Events CalendarPlus API URL on Multi-Site (Barista#1430) (#1935)]
 
-= [1.0.5] 2025-07-22 =
+= **v1.0.5** 2025-07-22 =
 
 **Fixed**
 * [Fix WP readme.txt file]
 
-= [1.0.4] 2025-06-18 =
+= **v1.0.4** 2025-06-18 =
 
 **Added**
 * [Add Calendar Plus Version String to DOM and API Responses (#1896)]
@@ -280,7 +284,7 @@ Remember to always make a backup of your database and files before updating!
 * [Fix/Calendar Plus Crash (Barista#1425) (#1903)]
 * [Add entity caches to ee event adapter (#1868)]
 
-= [1.0.3] 2025-05-06 =
+= **v1.0.3** 2025-05-06 =
 
 **Added**
 * [Implemented Settings for Week Start Day Selection (Barista#1401) (#1835)]
@@ -296,7 +300,7 @@ Remember to always make a backup of your database and files before updating!
 * [Rename Version Files and Fallback to Main File for Version (#1880)]
 * [Seperated i18n Utility Logic for Calendar Domains (Barista#1403) (#1884)]
 
-= [1.0.2] 2025-04-23 =
+= **v1.0.2** 2025-04-23 =
 
 **Fixed**
 * [Allow eslint rule jsx no new object as prop (Barista#1384) (#1814)]
@@ -311,7 +315,7 @@ Remember to always make a backup of your database and files before updating!
 * [Fix Collapse Filters on Narrow Screens (Barista#1392) (#1828)]
 * [Added Admin Setting to Show Filters on Top Instead of Sidebar (Barista#1396) (#1829)]
 
-= [1.0.1] 2025-04-23 =
+= **v1.0.1** 2025-04-23 =
 
 **Added**
 * [Calendar Plus Event Custom Post Type (#1732)]

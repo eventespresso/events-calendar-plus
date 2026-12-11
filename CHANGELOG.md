@@ -6,6 +6,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Releases
 
+### 1.0.17
+
+
+
+#### Changed
+ - [Fix Cafe Deploy Script Name for Ticket Dependencies (Barista#1546) (#2525)](https://github.com/eventespresso/cafe/pull/2525)
+
+
+
+
+
+
 ### 1.0.16
 
 #### Added
