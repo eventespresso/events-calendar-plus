@@ -3,7 +3,7 @@
 Contributors: eventespresso, garthkoyle, pebblo, charliespider, mohsinsr, alexkuc, knazart
 Tags: events, calendar, event, schedule, organizer
 Donate link: https://calendarplus.io
-Stable tag: 1.0.17
+Stable tag: 1.0.18
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -185,6 +185,12 @@ Please see the changelog for the complete list of changes in this release.
 Remember to always make a backup of your database and files before updating!
 
 == Changelog ==
+
+= **v1.0.18** =
+**Changed**
+* Use lighter default colours for the light theme
+* Improve accessibility to meet WCAG 2.1 AA
+* Improve the admin styles, with responsive list tables and fixed form labels
 
 = **v1.0.17** =
 **Fixed**

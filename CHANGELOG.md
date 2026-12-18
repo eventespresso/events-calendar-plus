@@ -6,6 +6,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Releases
 
+### 1.0.18
+
+
+
+#### Changed
+ - [Calendar+ lighter default light theme colours (#2546)](https://github.com/eventespresso/cafe/pull/2546)
+ - [Calendar+ accessibility fixes (WCAG 2.1 AA) (Barista#1547) (#2547)](https://github.com/eventespresso/cafe/pull/2547)
+ - [Admin UI CSS tweaks, responsive list tables and form label fixes (#2548)](https://github.com/eventespresso/cafe/pull/2548)
+
+
+
+
+
+
 ### 1.0.17
 
 

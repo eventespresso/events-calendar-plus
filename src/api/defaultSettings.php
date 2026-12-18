@@ -22,8 +22,8 @@ $commonSettings = [
     'customDateFormat'  => '',
 ];
 
-//styles for light theme
-$lightStyles = [
+// Light theme defaults before version 2, kept so the migration can tell saved colours from these defaults
+$v1LightStyles = [
     'calendarBackgroundColor' => '#ffffff',
     'calendarTextColor' => '#2D3539',
     'calendarToolbarBackgroundColor' => '#ffffff',
@@ -36,6 +36,26 @@ $lightStyles = [
     'eventTooltipColor' => '#6c6685',
     'eventTooltipTextColor' => '#FFFFFF',
     'eventModalBannerColor' => '#4cc2e6',
+    'eventModalBackgroundColor' => '#ffffff',
+    'eventModalCardsColor' => '#F1F3F4',
+    'filtersBackgroundColor' => '#ffffff',
+    'filtersTextColor' => '#2D3539',
+];
+
+//styles for light theme
+$lightStyles = [
+    'calendarBackgroundColor' => '#ffffff',
+    'calendarTextColor' => '#2D3539',
+    'calendarToolbarBackgroundColor' => '#ffffff',
+    'calendarTodayCellBackgroundColor' => '#eaf6ff',
+    'calendarPlaceholderCellBackgroundColor' => '#ffffff',
+    'calendarBordersColor' => '#dddddd',
+    'calendarButtonsColor' => '#2675C8',
+    'eventColor' => '#EAF8F9',
+    'eventTextColor' => '#2D3539',
+    'eventTooltipColor' => '#F6F5FA',
+    'eventTooltipTextColor' => '#2D3539',
+    'eventModalBannerColor' => '#F0F8FC',
     'eventModalBackgroundColor' => '#ffffff',
     'eventModalCardsColor' => '#F1F3F4',
     'filtersBackgroundColor' => '#ffffff',
@@ -64,8 +84,8 @@ $darkStyles = [
 
 // Old defaults styles
 $oldStyles = [
-    'light' => $lightStyles,
-    'dark' => $lightStyles, // Old dark styles were the same as light
+    'light' => $v1LightStyles,
+    'dark' => $v1LightStyles, // Old dark styles were the same as light
 ];
 
 // New defaults styles

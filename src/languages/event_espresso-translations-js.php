@@ -94,7 +94,7 @@ $generated_i18n_strings = array(
 	__( 'End date', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/admin/src/components/settings/BasicSettings/DateRangeSettings.tsx:65
-	// Reference: domains/calendarPlus/frontend/src/components/ui/DateRangePicker/DateRangePicker.tsx:103
+	// Reference: domains/calendarPlus/frontend/src/components/ui/DateRangePicker/DateRangePicker.tsx:105
 	__( 'Clear', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/admin/src/components/settings/BasicSettings/DefaultViewSelect.tsx:40
@@ -343,6 +343,7 @@ $generated_i18n_strings = array(
 	__( 'Event Modal Text Color', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/admin/src/lib/constants.ts:57
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/FiltersDrawer.tsx:90
 	__( 'Filters', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/admin/src/lib/constants.ts:58
@@ -378,18 +379,19 @@ $generated_i18n_strings = array(
 	// Reference: domains/calendarPlus/admin/src/lib/utils.ts:77
 	__( 'Dark mode calendar toolbar background color does not meet contrast requirements with text color.', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:130
-	__( 'Not Specified. For more details, please contact the organizer.', 'event_espresso' ),
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/ResultsStatus.tsx:64
+	/* translators: %d: number of events */
+	_n_noop( '%d event', '%d events', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:139
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/BasicInfoSection.tsx:35
+	__( 'Close', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:114
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/GetDirection.tsx:42
 	__( 'Get Directions', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:54
-	__( 'Unable to get your location. Please enable GPS and try again.', 'event_espresso' ),
-
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:62
-	__( 'Geolocation is not supported by your browser.', 'event_espresso' ),
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/CardsGridSection.tsx:98
+	__( 'Not Specified. For more details, please contact the organizer.', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/event-detail-modal/GetDirection.tsx:51
 	__( 'Type your address to get directions', 'event_espresso' ),
@@ -397,17 +399,40 @@ $generated_i18n_strings = array(
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/DateInputField.tsx:94
 	__( 'Select Date', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:65
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/DateInputField.tsx:95
+	__( 'Month', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/DateInputField.tsx:95
+	__( 'Date', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/FiltersDrawer.tsx:58
+	__( 'Filters (applied)', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:153
+	__( 'Choose date range', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:63
 	__( 'To', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:66
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:64
 	__( 'From', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:67
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ToolbarDateRangePicker.tsx:65
 	__( 'Select date range', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/FilterComponent.tsx:131
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/ViewMenu.tsx:67
+	__( 'Change view', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/FilterComponent.tsx:129
 	__( 'All', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/FilterComponent.tsx:137
+	/* translators: %s: filter group name, for example Venues */
+	__( 'All %s', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/HorizontalFIlters/FilterPillResetBadge.tsx:32
+	/* translators: %s: filter group name, for example Venues */
+	__( 'Clear %s filter', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/HorizontalFIlters/RenderHorizontalFilters.tsx:71
 	__( 'Country', 'event_espresso' ),
@@ -417,6 +442,10 @@ $generated_i18n_strings = array(
 
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/HorizontalFIlters/RenderHorizontalFilters.tsx:88
 	__( 'City', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/HorizontalFIlters/UnifiedFilterPill/UnifiedFilterPill.tsx:117
+	/* translators: %s: filter group name, for example Venues */
+	__( 'Search %s', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/LocationFilters.tsx:37
 	__( 'Location', 'event_espresso' ),
@@ -430,44 +459,76 @@ $generated_i18n_strings = array(
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/LocationFilters.tsx:60
 	__( 'Select City', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/EditablePrice.tsx:147
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/EditablePrice.tsx:142
 	__( 'Click to edit', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/EditablePrice.tsx:150
-	__( 'Edit price', 'event_espresso' ),
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/EditablePrice.tsx:146
+	/* translators: 1: Minimum price or Maximum price, 2: the price */
+	__( 'Edit %1$s, %2$s', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/PriceRangeFilter.tsx:210
 	__( 'No priced events in this date range.', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/RenderFilters.tsx:134
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/PriceRangeFilter.tsx:244
+	__( 'Minimum price', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/PriceRangeFilter/PriceRangeFilter.tsx:253
+	__( 'Maximum price', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/RenderFilters.tsx:140
 	__( 'Apply Filters', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/RenderFilters.tsx:144
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/RenderFilters.tsx:150
 	__( 'Reset', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/SearchFilter.tsx:56
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/SearchFilter.tsx:61
 	__( 'Search events', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/frontend/src/components/ui/DateRangePicker/DateRangePicker.tsx:115
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/filters/SearchFilter.tsx:73
+	__( 'Clear search', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:22
+	__( 'Previous month', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:23
+	__( 'Next month', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:37
+	__( 'Previous day', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:38
+	__( 'Next day', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:46
+	__( 'Previous week', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/toolbar/utils.tsx:47
+	__( 'Next week', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/calendar/views/month/DateCells.tsx:105
+	/* translators: 1: date, 2: number of events on that date */
+	_n_noop( '%1$s, %2$d event', '%1$s, %2$d events', 'event_espresso' ),
+
+	// Reference: domains/calendarPlus/frontend/src/components/ui/DateRangePicker/DateRangePicker.tsx:116
 	__( 'Apply', 'event_espresso' ),
 
 	// Reference: domains/calendarPlus/gridView/src/components/GridView.tsx:37
 	// Reference: domains/calendarPlus/listView/src/components/ListView.tsx:43
 	__( 'No events found.', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/gridView/src/components/event/EventCard.tsx:71
+	// Reference: domains/calendarPlus/gridView/src/components/event/EventCard.tsx:77
 	__( 'Image Coming Soon', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:17
+	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:18
 	__( 'Prev', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:20
+	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:21
 	__( 'Page', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:20
+	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:21
 	__( 'of', 'event_espresso' ),
 
-	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:23
+	// Reference: domains/calendarPlus/listView/src/components/pagination/Pagination.tsx:29
 	__( 'Next', 'event_espresso' )
 );
 /* THIS IS THE END OF THE GENERATED FILE */

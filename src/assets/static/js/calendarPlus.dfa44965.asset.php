@@ -1,1 +1,0 @@
-<?php return array('dependencies' => array('ramda', 'react', 'react-dom', 'wp-hooks', 'wp-i18n'), 'version' => 'e21aab8b1f1d32e93dda302d84da53d6');

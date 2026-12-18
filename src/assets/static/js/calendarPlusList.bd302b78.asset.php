@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('react', 'wp-hooks', 'wp-i18n'), 'version' => '6350d6a01e9d964afe0f0825b85223e6');

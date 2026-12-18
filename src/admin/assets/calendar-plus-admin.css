@@ -5,12 +5,6 @@
 
 /* WP ADMIN MENU */
 
-#menu-posts-calendar-event a {
-    display: flex;
-    flex-flow: row nowrap;
-    align-items: center;
-}
-
 #menu-posts-calendar-event.wp-menu-open > a,
 #menu-posts-calendar-event.wp-menu-open a.current {
     background-color: hsl(237, 27%, 40%) !important;
@@ -31,7 +25,6 @@
     font-family: system-ui, sans-serif !important;
     font-size: 16px;
     font-weight: 700;
-    padding: 7px 8px 2px 0 !important;
 
     span {
         font-size: 12px;
